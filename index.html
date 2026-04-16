@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" href="style.css"/>
+        <title>My Portfolio</title>
+    </head>
+    <body>
+      
+        <!--Navigation-->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contacts">Contacts</a>
+        </nav> 
+
+        <!--Hero-->
+        <section id="hero">
+            <div id="hero-text">
+                <h1 id="typed-text"></h1>
+                <p>I'm the most passionate and hardworking developer 
+                that you will get to work with. I am a computer science 
+                student at University of Venda, eager to apply my skills 
+                in real-world projects.</p>
+                <a href="#about" class="hero-btn">Learn more →</a>
+            </div>
+            <div id="hero-image">
+                <img src="chrishelda_converted.jpg" 
+                    alt="Chrishelda Lesetja" id="hero-photo"/>
+            </div>
+        </section>
+
+        <!--About-->
+        <section id="about" class="hidden">
+            <h2>About Me</h2>
+            <p>My name is Chrishelda Lesetja, a computer science student 
+            at University of Venda and an aspiring software developer with 
+            a strong interest in technology and problem-solving. I am 
+            currently developing my skills in programming, system design, 
+            and user interface development. I enjoy learning how software 
+            works from the backend logic to the frontend user experience.</p>
+            <p>I am passionate about building practical applications that 
+            solve real-world problems. Through my studies and personal 
+            practice, I have gained experience working with different 
+            programming languages and development environments. I am 
+            continuously improving my skills and exploring new technologies 
+            to become a well-rounded developer.</p>
+            <p>My goal is to become a well-rounded software developer and 
+            eventually a software engineer. I aim to build real-world 
+            applications that make a difference, contribute to open source 
+            projects, and grow into a role where I can lead and mentor 
+            other developers.</p>
+        </section>
+
+        <!--Skills-->
+        <section id="skills" class="slide-left">
+            <h2>Skills</h2>
+            <h3>Programming Languages</h3>
+            <ul>
+                <li>Java</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C++</li>
+            </ul>
+
+            <h3>Development Tools</h3>
+            <ul>
+                <li>NetBeans IDE</li>
+                <li>Visual Studio Code</li>
+                <li>Git & GitHub</li>
+                <li>Ubuntu Linux</li>
+            </ul>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Java Swing GUI Development</li>
+                <li>Object-Oriented Programming (OOP)</li>
+                <li>Linux Command Line</li>
+                <li>Debugging and Problem Solving</li>
+                <li>Human Computer Interaction Principles</li>
+            </ul>
+
+            <h3>Proficiency Levels</h3>
+            <div class="skill-bar-container">
+                <div class="skill-bar-label">
+                    <span>Java</span><span>80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+
+                <div class="skill-bar-label">
+                    <span>C++</span><span>75%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="75"></div>
+                </div>
+
+                <div class="skill-bar-label">
+                    <span>HTML</span><span>85%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="85"></div>
+                </div>
+
+                <div class="skill-bar-label">
+                    <span>CSS</span><span>80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+
+                <div class="skill-bar-label">
+                    <span>JavaScript</span><span>55%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="55"></div>
+                </div>
+            </div>
+        </section>
+
+        <!--Projects-->
+        <section id="projects" class="slide-right">
+            <h2>Projects</h2>
+
+            <div class="project-card hidden">
+                <h3>Student Grade Management System</h3>
+                <p>Engineered a console-based academic records system 
+                implementing modular architecture with separate functions 
+                for data input, GPA calculation, grade classification and 
+                report generation. Applied array manipulation, iterative 
+                algorithms and structured programming principles.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>Java</li>
+                    <li>NetBeans IDE</li>
+                    <li>OOP Principles</li>
+                    <li>Algorithm Design</li>
+                </ul>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Number Base Conversion Engine</h3>
+                <p>Designed and implemented a multi-base arithmetic 
+                conversion system supporting binary, decimal, hexadecimal 
+                and octal representations including fractional precision 
+                handling. Built to deepen understanding of digital logic 
+                systems as applied in COM 2120.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>C++</li>
+                    <li>NetBeans IDE</li>
+                    <li>Digital Systems Logic</li>
+                    <li>Bitwise Operations</li>
+                </ul>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Banking System Simulation</h3>
+                <p>Architected a menu-driven banking simulation implementing 
+                core financial operations — account creation, deposits, 
+                withdrawals and balance management. Focused on robust input 
+                validation and structured data modelling using C++ structs.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>C++</li>
+                    <li>NetBeans IDE</li>
+                    <li>Data Modelling</li>
+                    <li>Input Validation</li>
+                </ul>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Java Swing GUI Authentication System</h3>
+                <p>Built a graphical user authentication system applying 
+                Java Swing component architecture and event-driven 
+                programming patterns. Implemented credential validation 
+                logic and interface state management demonstrating HCI 
+                principles in real software design.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>Java</li>
+                    <li>Java Swing</li>
+                    <li>Event-Driven Programming</li>
+                    <li>HCI Principles</li>
+                </ul>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Linux Systems Programming</h3>
+                <p>Executed advanced Linux environment operations including 
+                compiling and executing C/C++ programs via GCC, shell 
+                scripting, process management and system call exploration. 
+                Developed proficiency in command-line driven development 
+                workflows.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>Ubuntu Linux</li>
+                    <li>C / C++</li>
+                    <li>GCC Compiler</li>
+                    <li>Bash Shell</li>
+                </ul>
+            </div>
+
+            <div class="project-card hidden">
+                <h3>Responsive Personal Portfolio — Full Stack</h3>
+                <p>Independently designed and engineered a fully responsive 
+                portfolio website from scratch without frameworks or 
+                templates. Implemented scroll-triggered animations, dynamic 
+                typing effects, active navigation state management and 
+                mobile-first responsive layout.</p>
+                <h4>Technologies Used</h4>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript ES6</li>
+                    <li>Intersection Observer API</li>
+                    <li>GitHub Pages</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!--Contacts-->
+        <section id="contacts" class="hidden">
+            <h2>Contact Me</h2>
+            <p>Email: <a href="mailto:chrisheldalesetjaseopa@gmail.com">
+                chrisheldalesetjaseopa@gmail.com</a>
+            </p>
+            <p>WhatsApp/Calls: 0726814735</p>
+            <div class="contact-links">
+                <a href="https://github.com/25040757" 
+                    target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/Lesetj_Chrishelda" 
+                    target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+        <!--Footer-->
+        <footer>
+            <p>Designed & Built by Chrishelda Lesetja &copy; 2026</p>
+        </footer>
+
+        <!-- Back to top button -->
+        <button id="back-to-top" title="Back to top">↑ Back to top</button>
+
+        <!--JavaScript-->
+        <script src="script.js"></script>
+    </body>
+</html>
