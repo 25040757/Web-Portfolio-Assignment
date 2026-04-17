@@ -4,7 +4,7 @@ A fully responsive personal portfolio website built from scratch using
 pure HTML, CSS and JavaScript — no frameworks or templates used.
 
 ## Live Demo
-[View Portfolio](https://25040757.github.io/web-portfolio)
+[View Portfolio](  https://25040757.github.io/Web-Portfolio-Assignment/)
 
 ## Features
 - Responsive split hero section with photo
